@@ -59,7 +59,7 @@ public class AlleleYearListSelectorDialog extends Dialog {
 		shell.setLayout(new GridLayout(2, false));
 		
 		Label alleleYearListLabel = new Label(shell, SWT.NONE);
-		alleleYearListLabel.setText("Allele year selector:");
+		alleleYearListLabel.setText("Allele selector:");
 		
 		ComboViewer alleleYearListSelector = new ComboViewer(shell);
 		alleleYearListSelector.setContentProvider(new IStructuredContentProvider() {
